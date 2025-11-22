@@ -1,13 +1,31 @@
-# κ¬©νγ PHP Ά¤©ο ο
+# PHP Project (Empty Starter)
 
-μ¨ ικ¬©νγ ε©δ θ §ο΅? ν«οΆκ Άανο©μ ι¥ηρ.
+This is an empty PHP project created as a starting point for development.
 
-## ?? α©οη΅ ιΆ¬δοι
-- ΰγ ικ¬©νγ §¦ι κ¤ι§ ι«ο©ε© ικ¥ιο (XAMPP/Apache).
-- εΆ¥ ικΆ­ε¥ γιξ: http://localhost/my-php-project/public
+## π€ How to Run
+- Place the project inside your local server directory (XAMPP/Apache).
+- Open your browser at: http://localhost/my-php-project/public
 
-## ?? μοθι ικ¬©νγ
-- public/ ? κιεΆ ιν¤μ΅
-- src/ ? ιθν§ ι««ο
-- config/ ? γ§§Ά
-- tests/ ? ¦Ά ©Ά
+## π“‚ Project Structure
+- **public/** β†’ Frontend files (entry point)
+- **src/** β†’ Core PHP source code
+- **config/** β†’ Configuration files
+- **tests/** β†’ Unit and integration tests
+
+## π”® Future Features
+- Database integration (MySQL or SQLite).
+- User authentication system.
+- RESTful API endpoints.
+- Unit testing with PHPUnit.
+- Deployment scripts for production servers.
+
+## π¤ Contributing
+Contributions are welcome!  
+1. Fork the repository.  
+2. Create a new branch (`git checkout -b feature-name`).  
+3. Commit your changes (`git commit -m "Add new feature"`).  
+4. Push to the branch (`git push origin feature-name`).  
+5. Open a Pull Request.
+
+## π“ License
+This project is licensed under the MIT License.
